@@ -16,6 +16,12 @@ american-flights/                      your copy of this repo
 
 The names here are examples. The pattern is to name the folder and the workspace file after the API, then start each project name with the same word.
 
+## Why it works this way
+
+- **One workspace, several projects.** An API often needs more than one Mule project. A VS Code multi-root workspace opens them together, and ACB can run several of them on one local Mule runtime.
+- **The workspace file sits beside the projects.** MuleSoft says not to save it inside a project folder. It is only a list of the project folders. ACB writes them as relative paths, so the list still works if you move the whole API folder.
+- **No project files are included.** ACB generates them for the runtime you choose. Copies kept here would go out of date, and a ready-made workspace file could collide with the one ACB creates.
+
 ## Before you start
 
 - **Visual Studio Code**, up to date. MuleSoft Vibes 2.0 needs version 1.101.0 or later.
@@ -25,17 +31,19 @@ The names here are examples. The pattern is to name the folder and the workspace
 
 MuleSoft's [setup page](https://docs.mulesoft.com/anypoint-code-builder/start-acb-desktop) has the full requirements.
 
-## 1. Get a copy
+## 1. Get your own copy
 
-Clone this repo into a folder named after your API:
+1. [Download the ZIP](https://github.com/agentv/acb-workshop-starter/archive/refs/heads/main.zip) and unpack it. The ZIP has no Git history and no link back to this repo.
+2. Rename the unpacked folder from `acb-workshop-starter-main` to the name of your API, such as `american-flights`. The rest of this guide calls it your **API folder**.
+3. Put it somewhere that is not inside another Mule project. On Windows, avoid network drives.
+
+If you want version control, start a new repository in the API folder:
 
 ```bash
-git clone https://github.com/agentv/acb-workshop-starter.git american-flights
+git init
 ```
 
-You can also download the ZIP from GitHub, unpack it and rename the folder. The rest of this guide calls it your **API folder**.
-
-Put it somewhere that is not inside another Mule project. On Windows, avoid network drives.
+The README is yours to replace once you know the steps.
 
 ## 2. Create the first project and the workspace
 
