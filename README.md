@@ -2,11 +2,12 @@
 
 A place to build one API and its related Mule projects in a single Anypoint Code Builder (ACB) workspace.
 
-This repo holds only this README and a `.gitignore`. ACB creates the project files and the workspace file as you follow the steps below. When you finish, your folder will look something like this:
+This repo holds only this README, a license and a `.gitignore`. ACB creates the project files and the workspace file as you follow the steps below. When you finish, your folder will look something like this:
 
 ```text
 american-flights/                      your copy of this repo
 ├── README.md
+├── LICENSE
 ├── .gitignore
 ├── american-flights.code-workspace    created by ACB with the first project
 ├── american-flights-impl/             a Mule project
@@ -97,3 +98,7 @@ Do not use **Open Folder** on the API folder. MuleSoft documents a nested projec
 ## Tested with
 
 Sections 2 and 3 were tested in December 2026 on macOS with Mule 4.13.2 and Java 17. ACB changes often, so labels may differ in your version. MuleSoft's [workspace page](https://docs.mulesoft.com/anypoint-code-builder/start-workspaces) is the reference.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
