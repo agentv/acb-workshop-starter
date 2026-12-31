@@ -1,0 +1,12 @@
+# Build output
+target/
+
+# Written by Anypoint Code Builder on each machine
+.mule/
+.tooling-project
+.vscode/
+**/src/test/resources/embedded*/
+
+# Operating system files
+.DS_Store
+Thumbs.db
